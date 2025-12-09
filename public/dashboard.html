@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Hawala Bank | Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="brand">Hawala Bank</div>
+    <div class="nav-links">
+      <span id="userLabel" class="user-label"></span>
+      <button class="btn outline small" onclick="logout()">Logout</button>
+    </div>
+  </nav>
+
+  <main class="container fade-in">
+    <section class="grid">
+      <div class="card">
+        <h3>Account Overview</h3>
+        <div id="info" class="info-block">
+          Loading account details...
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Deposit</h3>
+        <label>Amount</label>
+        <input id="depAmount" type="number" min="1" placeholder="Enter amount" />
+        <button onclick="deposit()" class="btn primary full">Deposit</button>
+      </div>
+
+      <div class="card">
+        <h3>Withdraw</h3>
+        <label>Amount</label>
+        <input id="wdAmount" type="number" min="1" placeholder="Enter amount" />
+        <button onclick="withdraw()" class="btn danger full">Withdraw</button>
+      </div>
+
+      <div class="card">
+        <h3>Transfer Funds</h3>
+        <label>Receiver Account Number</label>
+        <input id="toAcc" placeholder="e.g. AC10000001" />
+
+        <label>Amount</label>
+        <input id="trAmount" type="number" min="1" placeholder="Enter amount" />
+
+        <button onclick="transfer()" class="btn primary full">Transfer</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="history-header">
+        <h3>Transaction History</h3>
+        <button class="btn outline small" onclick="loadHistory()">Refresh</button>
+      </div>
+      <div id="history" class="history-table">
+        No transactions yet.
+      </div>
+    </section>
+
+    <p id="msg" class="msg center"></p>
+  </main>
+
+  <footer class="footer">
+    <p>Hawala Bank &copy; 2026 •@9573249806</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

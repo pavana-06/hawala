@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Hawala Bank | Login</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="brand">Hawala Bank</div>
+    <div class="nav-links">
+      <a href="index.html">Register</a>
+    </div>
+  </nav>
+
+  <main class="container fade-in">
+    <div class="center-wrapper">
+      <div class="card auth-card">
+        <h2>Welcome back</h2>
+        <p class="subtitle">Login to access your account dashboard.</p>
+
+        <label>Username</label>
+        <input id="username" placeholder="Enter username" />
+
+        <label>4-digit PIN</label>
+        <input id="pin" placeholder="****" maxlength="4" type="password" />
+
+        <button onclick="login()" class="btn primary full">Login</button>
+        <p id="msg" class="msg"></p>
+
+        <p class="small">
+          New to Hawala Bank?
+          <a href="index.html">Create an account</a>
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>Hawala Bank &copy; 2026 •@9573249806</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

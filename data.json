@@ -1,0 +1,74 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "",
+      "username": "",
+      "pin": ""
+    },
+    {
+      "id": 2,
+      "name": "Pavan Kumar",
+      "username": "user",
+      "pin": "2606"
+    },
+    {
+      "id": 3,
+      "name": "hiru",
+      "username": "hiru06",
+      "pin": "0000"
+    }
+  ],
+  "accounts": [
+    {
+      "id": 1,
+      "userId": 1,
+      "accNum": "AC10000001",
+      "balance": 0
+    },
+    {
+      "id": 2,
+      "userId": 2,
+      "accNum": "AC10000002",
+      "balance": 5667
+    },
+    {
+      "id": 3,
+      "userId": 3,
+      "accNum": "AC10000003",
+      "balance": 112333
+    }
+  ],
+  "txns": [
+    {
+      "id": 1,
+      "accountId": 2,
+      "type": "CREDIT",
+      "amount": 100000,
+      "balanceAfter": 105667,
+      "description": "Cash deposit",
+      "date": "2025-12-09T15:39:05.888Z"
+    },
+    {
+      "id": 2,
+      "accountId": 2,
+      "type": "DEBIT",
+      "amount": 100000,
+      "balanceAfter": 5667,
+      "description": "Transfer to AC10000003",
+      "date": "2025-12-09T15:39:09.590Z"
+    },
+    {
+      "id": 3,
+      "accountId": 3,
+      "type": "CREDIT",
+      "amount": 100000,
+      "balanceAfter": 112333,
+      "description": "Transfer from AC10000002",
+      "date": "2025-12-09T15:39:09.590Z"
+    }
+  ],
+  "nextUser": 4,
+  "nextAcc": 4,
+  "nextTxn": 4
+}

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Hawala Bank | Create Account</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="brand">Hawala Bank</div>
+    <div class="nav-links">
+      <a href="login.html">Login</a>
+    </div>
+  </nav>
+
+  <main class="container fade-in">
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Simple Online Banking for Students</h1>
+        <p>
+          Practice deposits, withdrawals and transfers in a safe local
+          environment built with Node.js. No real money, perfect for projects.
+        </p>
+        <ul class="hero-list">
+          <li>🔐 Local & offline – no internet required</li>
+          <li>💳 Unique account for every user</li>
+          <li>📈 Transaction history with running balance</li>
+        </ul>
+      </div>
+
+      <div class="card hero-card">
+        <h2>Create Account</h2>
+        <p class="subtitle">It only takes a few seconds.</p>
+
+        <label>Full Name</label>
+        <input id="name" placeholder="Enter your full name" />
+
+        <label>Username</label>
+        <input id="username" placeholder="Choose a username" />
+
+        <label>4-digit PIN</label>
+        <input id="pin" placeholder="1234" maxlength="4" type="password" />
+
+        <button onclick="register()" class="btn primary full">Register</button>
+        <p id="msg" class="msg"></p>
+
+        <p class="small">
+          Already have an account?
+          <a href="login.html">Login here</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Hawala Bank &copy; 2026 •@9573249806</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
